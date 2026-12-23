@@ -1,0 +1,437 @@
+section {
+    padding: 5rem 0;
+}
+
+section:nth-child(2n) {
+    background-color: #f8f8f8;
+}
+
+
+
+/* 섹션 타이틀 공통 사항 */
+section .title
+{
+    margin-bottom: 6rem;
+    text-align: center;
+}
+
+section .title h4 {
+    font-size: 1.35rem;
+    color: #000000;
+    position: relative;
+}
+
+section .title h2 {
+    color: #ffbb29;
+    font-size: 3.5rem;
+}
+
+section .title p {
+    font-size: 1.25rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+section .title h3 {
+    margin-top: 12px;
+    margin-bottom: 8px;
+    border: 2px solid black;
+}
+
+
+/* 나의 정보 about-self */
+.about .title {
+    margin-bottom: 4rem;
+}
+
+section .about-self::after {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+section .about-self .left {
+    width: 50%;
+    float: left;
+}
+
+section .about-self .left img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+section .about-self .right {
+    float: right;
+    width: 50%;
+    padding: 0 0 0 3rem;
+}
+
+.about-greeting {
+    margin-bottom: 0.25rem;
+    color: #263c91;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.about-name {
+    margin-bottom: 1.25rem;
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    line-height: 1.2;
+}
+
+.about-tagline {
+    margin-bottom: 1.75rem;
+    padding: 1rem 1.2rem;
+    border-left: 4px solid #ffbb29;
+    background: #f8f8f8;
+    color: #333;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.about-copy p {
+    margin: 1rem 0;
+    color: #444;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.about-education {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ddd;
+}
+
+.about-education span {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #263c91;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.about-education p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+
+/* 기술 및 프로젝트 */
+.skills .skills-self {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: start;
+}
+
+.skills-self .experience h3,
+.project-panel h3 {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.skills-self .skills-intro,
+.project-panel .project-intro {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.experience-list,
+.project-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.experience-list {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d8d8d8;
+}
+
+.project-list {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d8d8d8;
+}
+
+.toolkit {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d8d8d8;
+}
+
+.toolkit > h4 {
+    margin-bottom: 1rem;
+    font-size: 1.55rem;
+}
+
+.toolkit-group + .toolkit-group {
+    margin-top: 1.1rem;
+}
+
+.toolkit-group h5 {
+    margin-bottom: 0.55rem;
+    color: #263c91;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.toolkit-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.toolkit-tags li {
+    padding: 0.4rem 0.7rem;
+    border: 1px solid #dedede;
+    border-radius: 999px;
+    background: #fff;
+    color: #333;
+    font-size: 0.88rem;
+    line-height: 1.3;
+}
+
+.experience-item {
+    display: grid;
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+}
+
+.experience-period,
+.project-card .project-period {
+    color: #263c91;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.experience-period {
+    padding-top: 1.1rem;
+}
+
+.experience-detail,
+.project-card {
+    background: #fff;
+    padding: 1rem 1.15rem;
+}
+
+.experience-detail {
+    border-left: 3px solid #ffbb29;
+}
+
+.experience-detail h4,
+.project-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+}
+
+.experience-detail p,
+.project-card .project-description {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.experience-detail .experience-role,
+.project-card .project-role {
+    display: inline-block;
+    color: #263c91;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 0.55rem;
+}
+
+.project-card {
+    border-left: 3px solid #ffbb29;
+}
+
+.project-card .project-period {
+    margin-bottom: 0.35rem;
+}
+
+
+
+/* 나의 사이트 do-me */
+section .do-me::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+section .do-me .do-inner {
+    background-color: #fff;
+    width: 30%;
+    padding: 2rem;
+    float: left;
+    margin-right: 5%;
+    cursor: pointer;
+    color: inherit;
+    text-decoration: none;
+    transition: background-color 0.2s ease-out, color 0.2s ease-out, transform 0.2s ease-out;
+}
+
+section .do-me .do-inner:last-child {
+    margin-right: 0;
+}
+
+section .do-me .do-inner .icon i {
+    font-size: 2.5rem;
+    color: black;
+}
+
+section .do-me .do-inner .content h3 {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+section .do-me .do-inner .content p {
+    font-size: 1.15rem;
+}
+
+section .do-me .do-inner .site-link-label {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #263c91;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+section .do-me .do-inner:hover {
+    background-color: #000;
+    color: #fff;
+    transform: translateY(-4px);
+}
+
+section .do-me .do-inner:hover i {
+    color: white;
+}
+
+section .do-me .do-inner:hover .site-link-label,
+section .do-me .do-inner:focus-visible .site-link-label {
+    color: #ffbb29;
+}
+
+section .do-me .do-inner:focus-visible {
+    outline: 3px solid #263c91;
+    outline-offset: 4px;
+}
+
+
+
+
+/* 나의 연락망 contact-me */
+section.contact .contact-me::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+section.contact .contact-me .left {
+    width: 30%;
+    float: left;
+}
+
+section.contact .contact-me .right {
+    float: left;
+    width: 65%;
+    margin-left: 5%;
+    margin-bottom: 2rem;
+    border: 1px solid #ccc;
+    padding: 1rem;
+}
+
+
+section.contact .contact-me .left .card {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.25rem;   
+}
+
+section.contact .contact-me .left .card .icon i {
+    font-size: 2rem;
+    margin-right: 15px;
+}
+
+section.contact .contact-me .right .form-group {
+    margin-bottom: 1.25rem;
+}
+
+section.contact .contact-me .right .form-group label {
+    display: block;
+    margin-bottom: 0.85rem;
+}
+
+section.contact .contact-me .right .form-group label:focus {
+    border: 1px solid #719ECE;
+    box-shadow: 0 0 10px #719ECE;
+}
+
+section.contact .contact-me .right .form-group input {
+    padding: 0.625rem;
+    width: 100%;
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+section.contact .contact-me .right .form-group input:focus {
+    border: 1px solid #719ECE;
+    box-shadow: 0 0 10px #719ECE;
+}
+
+section.contact .contact-me .right .form-group textarea {
+    height: 300px;
+    width: 100%;
+    resize: none;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1em;
+}
+
+section.contact .contact-me .right .form-group textarea:focus {
+    outline: none;
+    border: 1px solid #719ECE;
+    box-shadow: 0 0 10px #719ECE;
+}
+
+section.contact .contact-me .right button {
+    width: 100%;
+    padding: 1rem;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+    color: black;
+    font-size: 25px;
+}
+
+section.contact .contact-me .right button:hover {
+    background-color: #000;
+    color: #fff;
+    transition: background-color 0.2s ease out, color 0.2s ease out;
+}
+
+section.contact .contact-me .right button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+section.contact .contact-status {
+    min-height: 1.5rem;
+    margin-top: 0.75rem;
+    color: #263c91;
+    line-height: 1.5;
+}
+
