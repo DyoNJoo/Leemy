@@ -26,23 +26,21 @@ footer .container {
     align-items: center;
 }
 
-.container .left {
-    float: left;
+footer .left {
     padding: 0 4rem;
 }
 
-.container .left h {
+footer .left h {
     color: white;
     font-size: 1rem;
 
 }
 
-.container .right {
-    float: right;
+footer .right {
     padding: 0 4rem;
 }
 
-.container .right h {
+footer .right h {
     color: white;
     font-size: 1rem;
 }

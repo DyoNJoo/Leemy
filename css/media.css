@@ -1,122 +1,195 @@
-@media screen and (max-width:1140px) {
-    main .container {
-        width: 992px;
+.container {
+    width: min(1140px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+main {
+    min-height: 100vh;
+    min-height: 100svh;
+    background-size: cover;
+}
+
+section[id] {
+    scroll-margin-top: 5rem;
+}
+
+section .title {
+    margin-bottom: clamp(2.5rem, 6vw, 4rem);
+}
+
+section .title h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+section .title h3 {
+    margin-inline: auto;
+    max-width: 8rem;
+}
+
+main .text-1,
+main .text-3 {
+    font-size: clamp(1.1rem, 3.2vw, 2rem);
+    line-height: 1.45;
+}
+
+main .text-2 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+section .do-me {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+section .do-me::after {
+    display: none;
+}
+
+section .do-me .do-inner {
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+}
+
+section.contact .contact-me .left,
+section.contact .contact-me .right {
+    float: none;
+    width: 100%;
+    margin-left: 0;
+}
+
+section.contact .contact-me .right .form-group input,
+section.contact .contact-me .right .form-group textarea {
+    font: inherit;
+    font-size: 1rem;
+}
+
+section.contact .contact-me .right .form-group textarea {
+    min-height: 12rem;
+    height: 12rem;
+    resize: vertical;
+}
+
+section.contact .contact-me .right button {
+    min-height: 3rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+footer .container {
+    width: min(1140px, calc(100% - 2rem));
+    gap: 1.5rem;
+}
+
+footer .left,
+footer .right {
+    min-width: 0;
+    padding-inline: 0;
+    overflow-wrap: anywhere;
+}
+
+footer .left h,
+footer .right h {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 960px) {
+    section .about-self .left,
+    section .about-self .right {
+        float: none;
+        width: 100%;
     }
 
-    section .container {
-        width: 600px;
+    section .about-self .left {
+        margin-bottom: 2rem;
     }
 
-    .skills .container {
-        width: 92%;
+    section .about-self .left img {
+        width: min(100%, 36rem);
+        margin-inline: auto;
+    }
+
+    section .about-self .right {
+        padding: 0;
     }
 
     .skills .skills-self {
-        gap: 2rem;
-    }
-
-    .project-list {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.5rem;
     }
 
     .experience-item {
-        grid-template-columns: 1fr;
-        gap: 0.35rem;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.5rem;
     }
 
     .experience-period {
         padding-top: 0;
     }
 
-    section .about-self .left {
-        width: 100%;
-        margin-bottom: 1.5rem;
+    section .do-me {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 720px) {
+    header {
+        padding: 0.55rem 0.75rem;
     }
 
-    section .about-self .right {
+    header .container {
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    header h1 button {
+        font-size: 1.5rem;
+        line-height: 1.2;
+    }
+
+    header nav {
         width: 100%;
+    }
+
+    header nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.1rem 0.35rem;
+    }
+
+    header nav ul li {
         padding: 0;
     }
 
-    section .do-me .do-inner {
-        width: 48%;
-        margin-bottom: 1.5rem;
-        margin-right: 0;
+    header nav ul li button {
+        min-height: 2.25rem;
+        padding: 0.25rem 0.4rem;
+        font-size: 0.95rem;
     }
 
-    section .do-me .do-inner:nth-child(2n+1) {
-        margin-right: 4%;
-    }
-
-    section .portfolio-me .portfolio-inner {
-        width: 48%;
-        margin-right: 0;
-    }
-
-    section .portfolio-me .portfolio-inner:nth-child(2n+1) {
-        margin-right: 4%;
-    }
-
-    section.contact .contact-me .left {
-        width: 100%;
-    }
-
-    section.contact .contact-me .right {
-        width: 100%;
-        margin-left: 0;
-    }
-}
-
-@media screen and (max-width:992px) {
     main .container {
-        width: 768px;
+        width: min(100% - 2rem, 36rem);
     }
 
-    section .portfolio-me .portfolio-inner {
-        width: 100%;
-        margin-right: 0;
-    }
-}
-
-@media screen and (max-width:768px) {
-    main .container {
-        width: 576px;
+    main .text-1,
+    main .text-2,
+    main .text-3 {
+        text-align: left;
     }
 
-    section .container {
-        width: 400px;
-    }
-
-    .skills .container {
-        width: 92%;
-    }
-
-    .skills .skills-self {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    section .do-me .do-inner {
-        width: 100%;
-        margin-right: 0;
-    }
-}
-
-@media screen and (max-width:576px) {
-    main .container {
-        width: 400px;
-    }
-
-    section .container {
-        width: 360px;
-    }
-
-    .skills .container {
-        width: 92%;
+    section {
+        padding: 3.75rem 0;
     }
 
     .about-name {
-        font-size: 2rem;
+        font-size: clamp(1.75rem, 7vw, 2.25rem);
     }
 
     .about-tagline {
@@ -128,20 +201,71 @@
         font-size: 1rem;
     }
 
+    .skills-self .experience h3,
+    .project-panel h3 {
+        font-size: 1.6rem;
+    }
+
+    footer .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        padding-block: 0.5rem;
+    }
+
+    section[id] {
+        scroll-margin-top: 7rem;
+    }
 }
 
-@media screen and (max-width:400px) {
-    main .container {
-        width: 320px;
+@media screen and (max-width: 480px) {
+    .container {
+        width: calc(100% - 1.5rem);
     }
 
-    section .container {
-        width: 320px;
+    main .container {
+        width: calc(100% - 2rem);
     }
-    main h4 {
-        font-size: 1.5rem;
+
+    section {
+        padding: 3rem 0;
     }
+
+    section .title {
+        margin-bottom: 2.25rem;
+    }
+
+    section .title h4 {
+        font-size: 1.1rem;
+    }
+
     section .title h2 {
-        font-size: 3rem;
+        font-size: clamp(1.9rem, 8vw, 2.4rem);
+    }
+
+    .about-tagline {
+        padding-inline: 0.75rem;
+    }
+
+    .experience-detail,
+    .project-card {
+        padding: 0.9rem;
+    }
+
+    section .do-me {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    section .do-me .do-inner {
+        padding: 1.4rem;
+    }
+
+    section.contact .contact-me .right {
+        padding: 0.85rem;
+    }
+
+    section.contact .contact-me .right .form-group textarea {
+        min-height: 10rem;
+        height: 10rem;
     }
 }

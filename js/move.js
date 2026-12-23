@@ -1,7 +1,14 @@
 const animationMove = function(selector) {
     const targetEl = document.querySelector(selector);
+    if (!targetEl) return;
+
     const browserScrollY = window.pageYOffset;
-    const targetScrollY = targetEl.getBoundingClientRect().top + browserScrollY;
+    const headerEl = document.querySelector("header");
+    const headerHeight = headerEl ? headerEl.offsetHeight : 0;
+    const targetScrollY = Math.max(
+        0,
+        targetEl.getBoundingClientRect().top + browserScrollY - headerHeight
+    );
 
     window.scrollTo({top : targetScrollY, behavior: 'smooth'});
 }
